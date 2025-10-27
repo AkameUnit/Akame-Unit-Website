@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akame Unit™</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Roboto',sans-serif; background: linear-gradient(135deg,#000000,#800000); color:#fff; scroll-behavior:smooth; overflow-x:hidden; transition:0.5s; }
+  body.dark { background: linear-gradient(135deg,#111,#330000); color:#fff; }
+  a { text-decoration:none; color:#ff4c4c; transition:0.3s; }
+  a:hover { color:#ff0000; }
+
+  header { position:fixed; top:0; width:100%; background:rgba(0,0,0,0.6); backdrop-filter:blur(10px); z-index:1000; }
+  nav { display:flex; justify-content:center; gap:2rem; padding:1rem; }
+  nav a { font-weight:700; font-size:1.1rem; }
+  #theme-toggle { position:fixed; right:20px; top:20px; background:#ff0000; border:none; padding:0.5rem 1rem; border-radius:8px; cursor:pointer; color:#fff; font-weight:bold; }
+
+  section { min-height:100vh; padding:100px 20px 50px 20px; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; position:relative; }
+  h1 { font-size:3rem; margin-bottom:1rem; color:#ff4c4c; }
+  h2 { font-size:2.2rem; margin-bottom:1rem; color:#fff; }
+  h3 { font-size:1.5rem; margin-top:1rem; margin-bottom:0.5rem; color:#fff; }
+  p { max-width:900px; margin-bottom:1rem; line-height:1.8; color:#fff; }
+
+  .card { background: rgba(0,0,0,0.5); backdrop-filter:blur(10px); border-radius:20px; padding:2rem; max-width:900px; margin:20px auto; box-shadow:0 8px 32px rgba(0,0,0,0.3); transition:0.3s; }
+  .card:hover { transform:translateY(-5px); box-shadow:0 12px 40px rgba(0,0,0,0.4); }
+
+  .btn { background:#ff4c4c; padding:0.8rem 2rem; border-radius:10px; margin:0.5rem; display:inline-block; font-weight:bold; transition:0.3s; }
+  .btn:hover { background:#fff; color:#ff4c4c; }
+
+  #bg-canvas { position:fixed; top:0; left:0; width:100%; height:100%; z-index:-1; }
+
+  footer { text-align:center; padding:2rem; color:#fff; font-size:0.9rem; }
+
+  ul { list-style:none; padding-left:0; margin-top:0.5rem; }
+</style>
+</head>
+<body class="light">
+
+<!-- Particle Background -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- Theme Toggle -->
+<button id="theme-toggle">Toggle Theme</button>
+
+<!-- Header / Navigation -->
+<header>
+  <nav>
+    <a href="#info">Unit Info</a>
+    <a href="#applications">Applications</a>
+    <a href="#boosters">Boosters</a>
+    <a href="#pages">Unit Pages</a>
+    <a href="#partnership">Partnership</a>
+  </nav>
+</header>
+
+<!-- Unit Info -->
+<section id="info">
+  <div class="card">
+    <img src="https://cdn.discordapp.com/attachments/1422375292479082610/1432157007493992611/111164.jpg?ex=690007a6&is=68feb626&hm=a3562892852050ae71f73aea93fabc9c43e4dfd1e17957057752dd05b047daa5&" alt="Akame Unit Logo" style="width:150px; margin-bottom:20px;">
+    <h1>Akame Unit™</h1>
+    <p>Akame Unit™ is a premier AMV anime editing Discord community, formerly Shadow Unit. With over 500 active members worldwide, we provide opportunities to improve editing skills and increase video reach. Members gain exposure on YouTube, TikTok, and other platforms through collaborations and showcases.</p>
+    <p>Our community offers challenges, feedback, and events designed to inspire creativity and foster collaboration. Whether aiming for GEN 0 elite status or starting fresh, Akame Unit™ supports growth at every level.</p>
+    <a href="https://discord.gg/3jKe5bhavb" class="btn">Join Discord</a>
+  </div>
+</section>
+
+<!-- Applications -->
+<section id="applications">
+  <div class="card">
+    <h2>Unit Applications</h2>
+    <p>We accept editors through a tiered system that matches skill levels with opportunities for growth:</p>
+    <ul>
+      <li><strong>GEN 0:</strong> Highest tier for elite editors. Creativity and technical excellence required. <a class="btn" href="https://dyno.gg/form/ae058386" target="_blank">Apply</a></li>
+      <li><strong>GEN 1:</strong> Mid-tier for above-average editors seeking mentorship and exposure. <a class="btn" href="https://dyno.gg/form/187df1aa" target="_blank">Apply</a></li>
+      <li><strong>GEN 2:</strong> Entry-level tier to join and develop skills in a supportive environment. <a class="btn" href="https://dyno.gg/form/45b53af5" target="_blank">Apply</a></li>
+    </ul>
+    <p>For rules and guidelines, visit our <a href="https://discord.com/channels/1351223559284068395/1408950399511035904" target="_blank">Discord rules page</a>.</p>
+  </div>
+</section>
+
+<!-- Boosters -->
+<section id="boosters">
+  <div class="card">
+    <h2>Server Boosters Perks</h2>
+    <ul>
+      <li>Access to Shadow's treasure dungeon: special project files and editing packs.</li>
+      <li>Exclusive requests: tutorials and guidance.</li>
+      <li>Special booster role with additional perks.</li>
+      <li>Feature on Shadow’s YouTube page (request needed).</li>
+      <li>Access to special uploads channel.</li>
+      <li>More perks coming soon ❤️</li>
+    </ul>
+    <p>Boosters help Akame Unit™ grow and receive recognition and resources for their editing journey.</p>
+  </div>
+</section>
+
+<!-- Unit Pages -->
+<section id="pages">
+  <div class="card">
+    <h2>Unit Pages</h2>
+    <p>Follow Akame Unit™ for highlights, tutorials, and showcases:</p>
+    <a href="https://www.youtube.com/@AkameUnit" target="_blank" class="btn">YouTube</a>
+    <a href="https://www.tiktok.com/@akame.unit" target="_blank" class="btn">TikTok</a>
+  </div>
+</section>
+
+<!-- Partnership Card -->
+<section id="partnership">
+  <div class="card">
+    <h2>AKAME UNIT™ — PARTNERSHIP CARD</h2>
+    <h3>About Us</h3>
+    <ul>
+      <li>We are <strong>Akame Unit™</strong> — a growing AMV editing team focused on quality and creativity.</li>
+      <li>Experienced editors and strong visual branding.</li>
+      <li>Three skill tiers — open to all levels.</li>
+      <li>Access to overlays, SFX, and project files.</li>
+    </ul>
+    <h3>Why Partner With Akame Unit™</h3>
+    <ul>
+      <li>Active and engaged community.</li>
+      <li>Consistent, high-quality editing output.</li>
+      <li>Dedicated to growth, improvement, and collaboration.</li>
+    </ul>
+    <h3>Interested?</h3>
+    <ul>
+      <li>DM <strong>bread.op</strong>, <strong>croxo7</strong>, <strong>olkx1</strong> or <strong>zevoxamv28</strong> to discuss a partnership</li>
+    </ul>
+    <a href="https://discord.gg/3jKe5bhavb" target="_blank" class="btn">Join Discord</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; Akame Unit™ 2025 | Designed with matte aesthetic and Apple-style layout</p>
+</footer>
+
+<script>
+  // Theme toggle
+  const toggle = document.getElementById('theme-toggle');
+  toggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    document.body.classList.toggle('light');
+  });
+
+  // Smooth scroll
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(link.getAttribute('href'));
+      if(target) target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Particle background
+  const canvas = document.getElementById('bg-canvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  class Particle {
+    constructor() {
+      this.x = Math.random() * canvas.width;
+      this.y = Math.random() * canvas.height;
+      this.size = Math.random() * 2 + 1;
+      this.speedX = Math.random() * 0.5 - 0.25;
+      this.speedY = Math.random() * 0.5 - 0.25;
+      this.color = Math.random() < 0.5 ? 'white' : 'red';
+      this.alpha = Math.random() * 0.8 + 0.2;
+    }
+    update() {
+      this.x += this.speedX;
+      this.y += this.speedY;
+      if(this.x < 0) this.x = canvas.width;
+      if(this.x > canvas.width) this.x = 0;
+      if(this.y < 0) this.y = canvas.height;
+      if(this.y > canvas.height) this.y = 0;
+    }
+    draw() {
+      ctx.fillStyle = `rgba(${this.color==='red'?'255,0,0':'255,255,255'},${this.alpha})`;
+      ctx.beginPath();
+      ctx.arc(this.x,this.y,this.size,0,Math.PI*2);
+      ctx.fill();
+    }
+  }
+
+  let particlesArray = [];
+  for(let i=0;i<200;i++) particlesArray.push(new Particle());
+
+  function animate() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    particlesArray.forEach(p => { p.update(); p.draw(); });
+    requestAnimationFrame(animate);
+  }
+  animate();
+
+  window.addEventListener('resize', () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  });
+</script>
+
+</body>
+</html>
